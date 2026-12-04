@@ -1,0 +1,11 @@
+# Python 3.11
+# For GPU (CUDA) torch, install it first from https://pytorch.org/get-started/locally/
+torch>=2.14
+transformers>=5.26
+accelerate>=1.16   # required by transformers.Trainer
+datasets>=3.1
+safetensors>=0.8
+numpy>=2.4
+scipy>=1.17
+scikit-learn>=1.9
+tqdm>=4.67
